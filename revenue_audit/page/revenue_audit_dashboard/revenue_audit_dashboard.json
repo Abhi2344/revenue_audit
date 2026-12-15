@@ -1,0 +1,21 @@
+{
+  "doctype": "Page",
+  "name": "revenue-audit-dashboard",
+  "title": "Revenue Audit Dashboard",
+  "module": "Revenue Audit",
+  "standard": "Yes",
+  "roles": [
+    {
+      "role": "Revenue Audit Manager"
+    },
+    {
+      "role": "Revenue Audit Operator"
+    },
+    {
+      "role": "Revenue Audit Finance"
+    },
+    {
+      "role": "Revenue Audit Viewer"
+    }
+  ]
+}

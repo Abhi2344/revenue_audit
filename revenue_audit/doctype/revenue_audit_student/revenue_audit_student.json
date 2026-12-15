@@ -1,0 +1,118 @@
+{
+  "doctype": "DocType",
+  "name": "Revenue Audit Student",
+  "module": "Revenue Audit",
+  "custom": 0,
+  "istable": 1,
+  "engine": "InnoDB",
+  "field_order": [
+    "student_id",
+    "student_name",
+    "email",
+    "claim_reference",
+    "claim_amount",
+    "case_number",
+    "university_response",
+    "claim_status",
+    "invoice_status",
+    "payment_status",
+    "last_followup_date",
+    "next_followup_date",
+    "remarks"
+  ],
+  "fields": [
+    {
+      "fieldname": "student_id",
+      "label": "Student ID",
+      "fieldtype": "Data",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "student_name",
+      "label": "Student Name",
+      "fieldtype": "Data",
+      "reqd": 0,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "email",
+      "label": "Email",
+      "fieldtype": "Data",
+      "reqd": 0
+    },
+    {
+      "fieldname": "claim_reference",
+      "label": "Claim Reference",
+      "fieldtype": "Data",
+      "reqd": 0
+    },
+    {
+      "fieldname": "claim_amount",
+      "label": "Claim Amount",
+      "fieldtype": "Currency",
+      "reqd": 0
+    },
+    {
+      "fieldname": "case_number",
+      "label": "Case Number",
+      "fieldtype": "Int",
+      "reqd": 0
+    },
+    {
+      "fieldname": "university_response",
+      "label": "University Response",
+      "fieldtype": "Select",
+      "reqd": 1,
+      "options": "Pending\nConfirmed\nUnconfirmed\nRejected",
+      "default": "Pending",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "claim_status",
+      "label": "Claim Status",
+      "fieldtype": "Select",
+      "reqd": 1,
+      "options": "Not Started\nSubmitted\nUnder Review\nConfirmed\nRejected",
+      "default": "Not Started",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "invoice_status",
+      "label": "Invoice Status",
+      "fieldtype": "Select",
+      "reqd": 0,
+      "options": "Not Invoiced\nInvoiced\nDisputed\nCorrected and Resent",
+      "default": "Not Invoiced"
+    },
+    {
+      "fieldname": "payment_status",
+      "label": "Payment Status",
+      "fieldtype": "Select",
+      "reqd": 0,
+      "options": "Not Due\nOutstanding\nPartially Paid\nPaid",
+      "default": "Not Due"
+    },
+    {
+      "fieldname": "last_followup_date",
+      "label": "Last Follow-up Date",
+      "fieldtype": "Date",
+      "reqd": 0
+    },
+    {
+      "fieldname": "next_followup_date",
+      "label": "Next Follow-up Date",
+      "fieldtype": "Date",
+      "reqd": 0
+    },
+    {
+      "fieldname": "remarks",
+      "label": "Remarks",
+      "fieldtype": "Small Text",
+      "reqd": 0
+    }
+  ],
+  "permissions": [],
+  "track_changes": 0,
+  "allow_rename": 0
+}

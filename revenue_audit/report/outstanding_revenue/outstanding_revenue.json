@@ -1,0 +1,18 @@
+{
+  "doctype": "Report",
+  "name": "Outstanding Revenue",
+  "report_name": "Outstanding Revenue",
+  "ref_doctype": "Revenue Audit Batch",
+  "report_type": "Query Report",
+  "is_standard": "Yes",
+  "module": "Revenue Audit",
+  "roles": [
+    {
+      "role": "Revenue Audit Finance"
+    },
+    {
+      "role": "System Manager"
+    }
+  ],
+  "query": "SELECT name AS \"Batch:Link/Revenue Audit Batch:150\", university AS \"University:Link/University:160\", status AS \"Status:Data:130\", total_invoice_amount AS \"Invoiced:Currency:140\", total_received_amount AS \"Received:Currency:140\", outstanding_amount AS \"Outstanding:Currency:140\" FROM `tabRevenue Audit Batch` WHERE outstanding_amount > 0 ORDER BY outstanding_amount DESC"
+}

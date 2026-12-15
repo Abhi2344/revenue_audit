@@ -1,0 +1,87 @@
+{
+  "doctype": "DocType",
+  "name": "University Campus",
+  "module": "Revenue Audit",
+  "custom": 0,
+  "istable": 0,
+  "engine": "InnoDB",
+  "field_order": [
+    "campus_name",
+    "university",
+    "campus_code",
+    "contact_email",
+    "enabled"
+  ],
+  "fields": [
+    {
+      "fieldname": "campus_name",
+      "label": "Campus Name",
+      "fieldtype": "Data",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "university",
+      "label": "University",
+      "fieldtype": "Link",
+      "reqd": 1,
+      "options": "University",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "campus_code",
+      "label": "Campus Code",
+      "fieldtype": "Data",
+      "reqd": 0
+    },
+    {
+      "fieldname": "contact_email",
+      "label": "Contact Email",
+      "fieldtype": "Data",
+      "reqd": 0
+    },
+    {
+      "fieldname": "enabled",
+      "label": "Enabled",
+      "fieldtype": "Check",
+      "reqd": 0,
+      "default": 1
+    }
+  ],
+  "permissions": [
+    {
+      "role": "Revenue Audit Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0
+    },
+    {
+      "role": "Revenue Audit Operator",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0
+    },
+    {
+      "role": "Revenue Audit Viewer",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0
+    }
+  ],
+  "track_changes": 1,
+  "allow_rename": 0,
+  "autoname": "field:campus_name",
+  "title_field": "campus_name"
+}

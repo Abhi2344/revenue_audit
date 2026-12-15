@@ -1,0 +1,155 @@
+{
+  "doctype": "DocType",
+  "name": "Revenue Audit Issue",
+  "module": "Revenue Audit",
+  "custom": 0,
+  "istable": 0,
+  "engine": "InnoDB",
+  "field_order": [
+    "naming_series",
+    "issue_title",
+    "batch",
+    "student_id",
+    "case_number",
+    "is_panel_only",
+    "issue_category",
+    "priority",
+    "owner",
+    "status",
+    "resolution_remarks",
+    "resolved_on"
+  ],
+  "fields": [
+    {
+      "fieldname": "naming_series",
+      "label": "Series",
+      "fieldtype": "Select",
+      "options": "RAI-.#####",
+      "reqd": 1
+    },
+    {
+      "fieldname": "issue_title",
+      "label": "Issue Title",
+      "fieldtype": "Data",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "batch",
+      "label": "Revenue Audit Batch",
+      "fieldtype": "Link",
+      "reqd": 1,
+      "options": "Revenue Audit Batch",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "student_id",
+      "label": "Student ID",
+      "fieldtype": "Data",
+      "reqd": 0
+    },
+    {
+      "fieldname": "case_number",
+      "label": "Case Number",
+      "fieldtype": "Int",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "is_panel_only",
+      "label": "Panel Only (No Workflow Step)",
+      "fieldtype": "Check",
+      "reqd": 0,
+      "default": 0
+    },
+    {
+      "fieldname": "issue_category",
+      "label": "Issue Category",
+      "fieldtype": "Select",
+      "reqd": 0,
+      "options": "Missing Student\nClaim Mismatch\nNo University Response\nStudent Details Mismatch\nInvoice Discrepancy\nPayment Delay\nOther"
+    },
+    {
+      "fieldname": "priority",
+      "label": "Priority",
+      "fieldtype": "Select",
+      "reqd": 0,
+      "options": "Low\nMedium\nHigh\nCritical",
+      "default": "Medium"
+    },
+    {
+      "fieldname": "owner",
+      "label": "Assigned To",
+      "fieldtype": "Link",
+      "reqd": 0,
+      "options": "User"
+    },
+    {
+      "fieldname": "status",
+      "label": "Status",
+      "fieldtype": "Select",
+      "reqd": 0,
+      "options": "Open\nIn Progress\nWaiting for University\nResolved\nClosed",
+      "default": "Open",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "resolution_remarks",
+      "label": "Resolution Remarks",
+      "fieldtype": "Small Text",
+      "reqd": 0
+    },
+    {
+      "fieldname": "resolved_on",
+      "label": "Resolved On",
+      "fieldtype": "Date",
+      "reqd": 0
+    }
+  ],
+  "permissions": [
+    {
+      "role": "Revenue Audit Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0
+    },
+    {
+      "role": "Revenue Audit Operator",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0
+    },
+    {
+      "role": "Revenue Audit Finance",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0
+    },
+    {
+      "role": "Revenue Audit Viewer",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0
+    }
+  ],
+  "track_changes": 1,
+  "allow_rename": 0,
+  "autoname": "naming_series:",
+  "naming_series": "RAI-.#####"
+}

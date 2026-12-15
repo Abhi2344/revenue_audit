@@ -1,0 +1,18 @@
+{
+  "doctype": "Report",
+  "name": "Pending Claims",
+  "report_name": "Pending Claims",
+  "ref_doctype": "Revenue Audit Batch",
+  "report_type": "Query Report",
+  "is_standard": "Yes",
+  "module": "Revenue Audit",
+  "roles": [
+    {
+      "role": "Revenue Audit Operator"
+    },
+    {
+      "role": "System Manager"
+    }
+  ],
+  "query": "SELECT b.name AS \"Batch:Link/Revenue Audit Batch:150\", s.student_id AS \"Student ID:Data:120\", s.student_name AS \"Student:Data:180\", s.claim_reference AS \"Claim Ref:Data:130\", s.claim_status AS \"Claim Status:Data:120\", s.university_response AS \"University Response:Data:150\", s.next_followup_date AS \"Next Follow-up:Date:110\", s.claim_amount AS \"Claim Amount:Currency:120\" FROM `tabRevenue Audit Student` s INNER JOIN `tabRevenue Audit Batch` b ON b.name=s.parent WHERE s.parenttype='Revenue Audit Batch' AND s.parentfield='students' AND (s.claim_status!='Confirmed' OR s.university_response!='Confirmed') ORDER BY s.next_followup_date"
+}

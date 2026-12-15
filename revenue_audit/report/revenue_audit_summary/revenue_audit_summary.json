@@ -1,0 +1,18 @@
+{
+  "doctype": "Report",
+  "name": "Revenue Audit Summary",
+  "report_name": "Revenue Audit Summary",
+  "ref_doctype": "Revenue Audit Batch",
+  "report_type": "Query Report",
+  "is_standard": "Yes",
+  "module": "Revenue Audit",
+  "roles": [
+    {
+      "role": "Revenue Audit Manager"
+    },
+    {
+      "role": "System Manager"
+    }
+  ],
+  "query": "SELECT name AS \"Batch:Link/Revenue Audit Batch:180\", university AS \"University:Link/University:160\", academic_intake AS \"Intake:Link/Academic Intake:120\", status AS \"Status:Data:130\", total_students AS \"Students:Int:90\", confirmed_students AS \"Confirmed:Int:90\", pending_students AS \"Pending:Int:90\", total_claim_amount AS \"Claimed:Currency:120\", total_invoice_amount AS \"Invoiced:Currency:120\", total_received_amount AS \"Received:Currency:120\", outstanding_amount AS \"Outstanding:Currency:120\" FROM `tabRevenue Audit Batch` ORDER BY modified DESC"
+}

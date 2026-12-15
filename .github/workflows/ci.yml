@@ -1,0 +1,23 @@
+name: Frappe app checks
+on:
+  push:
+  pull_request:
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Compile Python
+        run: python -m compileall -q revenue_audit
+      - name: Validate JSON
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          for p in Path("revenue_audit").rglob("*.json"):
+              json.loads(p.read_text())
+          print("All JSON files are valid")
+          PY

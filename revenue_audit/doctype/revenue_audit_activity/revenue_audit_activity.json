@@ -1,0 +1,105 @@
+{
+  "doctype": "DocType",
+  "name": "Revenue Audit Activity",
+  "module": "Revenue Audit",
+  "custom": 0,
+  "istable": 0,
+  "engine": "InnoDB",
+  "field_order": [
+    "batch",
+    "student_row",
+    "activity_type",
+    "description",
+    "activity_datetime",
+    "performed_by"
+  ],
+  "fields": [
+    {
+      "fieldname": "batch",
+      "label": "Revenue Audit Batch",
+      "fieldtype": "Link",
+      "reqd": 1,
+      "options": "Revenue Audit Batch",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "student_row",
+      "label": "Student Row ID",
+      "fieldtype": "Data",
+      "reqd": 0
+    },
+    {
+      "fieldname": "activity_type",
+      "label": "Activity Type",
+      "fieldtype": "Select",
+      "reqd": 1,
+      "options": "Student Import\nClaim Submitted\nUniversity Response\nReminder Sent\nStudent Checked\nClaim Resent\nInvoice Created\nInvoice Verified\nPayment Received\nFollow-up Overdue\nBatch Status Changed\nOther",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "description",
+      "label": "Description",
+      "fieldtype": "Small Text",
+      "reqd": 1
+    },
+    {
+      "fieldname": "activity_datetime",
+      "label": "Activity Date/Time",
+      "fieldtype": "Datetime",
+      "reqd": 0,
+      "default": "Now"
+    },
+    {
+      "fieldname": "performed_by",
+      "label": "Performed By",
+      "fieldtype": "Data",
+      "reqd": 0,
+      "default": "__user"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "Revenue Audit Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0
+    },
+    {
+      "role": "Revenue Audit Operator",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0
+    },
+    {
+      "role": "Revenue Audit Finance",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0
+    },
+    {
+      "role": "Revenue Audit Viewer",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0
+    }
+  ],
+  "track_changes": 1,
+  "allow_rename": 0,
+  "autoname": "RA-ACT-.#####"
+}

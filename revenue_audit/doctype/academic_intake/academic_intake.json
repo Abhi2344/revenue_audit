@@ -1,0 +1,85 @@
+{
+  "doctype": "DocType",
+  "name": "Academic Intake",
+  "module": "Revenue Audit",
+  "custom": 0,
+  "istable": 0,
+  "engine": "InnoDB",
+  "field_order": [
+    "intake_name",
+    "academic_year",
+    "start_date",
+    "end_date",
+    "enabled"
+  ],
+  "fields": [
+    {
+      "fieldname": "intake_name",
+      "label": "Intake Name",
+      "fieldtype": "Data",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "academic_year",
+      "label": "Academic Year",
+      "fieldtype": "Data",
+      "reqd": 0
+    },
+    {
+      "fieldname": "start_date",
+      "label": "Start Date",
+      "fieldtype": "Date",
+      "reqd": 0
+    },
+    {
+      "fieldname": "end_date",
+      "label": "End Date",
+      "fieldtype": "Date",
+      "reqd": 0
+    },
+    {
+      "fieldname": "enabled",
+      "label": "Enabled",
+      "fieldtype": "Check",
+      "reqd": 0,
+      "default": 1
+    }
+  ],
+  "permissions": [
+    {
+      "role": "Revenue Audit Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0
+    },
+    {
+      "role": "Revenue Audit Operator",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0
+    },
+    {
+      "role": "Revenue Audit Viewer",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0
+    }
+  ],
+  "track_changes": 1,
+  "allow_rename": 0,
+  "autoname": "field:intake_name",
+  "title_field": "intake_name"
+}
